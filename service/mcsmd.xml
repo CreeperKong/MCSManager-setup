@@ -1,0 +1,10 @@
+<service>
+
+  <id>mcsmd</id>
+  <name>MCSManager Daemon</name>
+  <description>MCSManager Daemon Service</description>
+  <executable>node.exe</executable>
+  <arguments>app.js</arguments>
+  <log mode="none"/>
+
+</service>
